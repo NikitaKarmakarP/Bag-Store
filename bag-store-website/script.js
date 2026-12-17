@@ -338,6 +338,7 @@ const dom = {
   headerWhatsappBtn: document.getElementById("headerWhatsappBtn"),
   offerWhatsappBtn: document.getElementById("offerWhatsappBtn"),
   contactWhatsappBtn: document.getElementById("contactWhatsappBtn"),
+  footerWhatsappBtn: document.getElementById("footerWhatsappBtn"),
   floatingWhatsappBtn: document.getElementById("floatingWhatsappBtn"),
   headerSearchBtn: document.getElementById("headerSearchBtn"),
   currentYear: document.getElementById("currentYear"),
@@ -764,8 +765,23 @@ function setupGeneralWhatsAppButtons() {
 
   dom.headerWhatsappBtn.addEventListener("click", () => openWhatsAppWithMessage(defaultEnquiry));
   dom.contactWhatsappBtn.addEventListener("click", () => openWhatsAppWithMessage(defaultEnquiry));
+  if (dom.footerWhatsappBtn) {
+    dom.footerWhatsappBtn.addEventListener("click", () => openWhatsAppWithMessage(defaultEnquiry));
+  }
   dom.floatingWhatsappBtn.addEventListener("click", () => openWhatsAppWithMessage(defaultEnquiry));
   dom.offerWhatsappBtn.addEventListener("click", () => openWhatsAppWithMessage(offerEnquiry));
+}
+
+function setupFooterCategoryLinks() {
+  const footerCatLinks = document.querySelectorAll("[data-footer-category]");
+  footerCatLinks.forEach((link) => {
+    link.addEventListener("click", () => {
+      const categoryName = link.getAttribute("data-footer-category");
+      if (categoryName) {
+        setActiveCategory(categoryName);
+      }
+    });
+  });
 }
 
 function setupScrollReveal() {
@@ -807,5 +823,6 @@ document.addEventListener("DOMContentLoaded", () => {
   setupNavigation();
   setupSearchAndModalEvents();
   setupGeneralWhatsAppButtons();
+  setupFooterCategoryLinks();
   setupScrollReveal();
 });
