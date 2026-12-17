@@ -338,6 +338,7 @@ const dom = {
   headerWhatsappBtn: document.getElementById("headerWhatsappBtn"),
   offerWhatsappBtn: document.getElementById("offerWhatsappBtn"),
   contactWhatsappBtn: document.getElementById("contactWhatsappBtn"),
+  mapLocationWhatsappBtn: document.getElementById("mapLocationWhatsappBtn"),
   footerWhatsappBtn: document.getElementById("footerWhatsappBtn"),
   floatingWhatsappBtn: document.getElementById("floatingWhatsappBtn"),
   headerSearchBtn: document.getElementById("headerSearchBtn"),
@@ -762,9 +763,13 @@ function setupSearchAndModalEvents() {
 function setupGeneralWhatsAppButtons() {
   const defaultEnquiry = `Hello ${STORE_CONFIG.storeName}, I would like to enquire about your bags and current availability.`;
   const offerEnquiry = `Hello ${STORE_CONFIG.storeName}, please share details about your current special offers and combo deals.`;
+  const locationEnquiry = `Hello ${STORE_CONFIG.storeName}, please share your store's exact Google Maps location pin and directions.`;
 
   dom.headerWhatsappBtn.addEventListener("click", () => openWhatsAppWithMessage(defaultEnquiry));
   dom.contactWhatsappBtn.addEventListener("click", () => openWhatsAppWithMessage(defaultEnquiry));
+  if (dom.mapLocationWhatsappBtn) {
+    dom.mapLocationWhatsappBtn.addEventListener("click", () => openWhatsAppWithMessage(locationEnquiry));
+  }
   if (dom.footerWhatsappBtn) {
     dom.footerWhatsappBtn.addEventListener("click", () => openWhatsAppWithMessage(defaultEnquiry));
   }
