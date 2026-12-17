@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="800" viewBox="0 0 800 800">
+  <rect width="800" height="800" fill="#f5f1eb" />
+  <ellipse cx="400" cy="615" rx="235" ry="24" fill="#e4ddd2" />
+  <!-- Shoulder strap -->
+  <path d="M200 390 C190 230, 610 230, 600 390" fill="none" stroke="#855a36" stroke-width="14" stroke-linecap="round" />
+  <!-- Duffel body -->
+  <rect x="175" y="360" width="450" height="225" rx="44" fill="#3a453b" />
+  <!-- Saddle leather trim bands -->
+  <rect x="265" y="360" width="26" height="225" fill="#9a6b42" />
+  <rect x="509" y="360" width="26" height="225" fill="#9a6b42" />
+  <!-- Top handles -->
+  <path d="M278 360 C278 275, 522 275, 522 360" fill="none" stroke="#9a6b42" stroke-width="16" stroke-linecap="round" />
+  <!-- Center zipper line -->
+  <line x1="205" y1="400" x2="595" y2="400" stroke="#c89d54" stroke-width="5" stroke-dasharray="10 6" />
+  <!-- Side pocket -->
+  <rect x="330" y="438" width="140" height="92" rx="14" fill="#2f3830" stroke="#4d5a4e" stroke-width="3" />
+  <text x="400" y="690" font-family="Georgia, serif" font-size="24" fill="#1c2a24" text-anchor="middle">Weekend Travel Duffel</text>
+  <text x="400" y="722" font-family="Arial, sans-serif" font-size="15" fill="#777269" text-anchor="middle">Placeholder Graphic — Replace with product photo</text>
+</svg>

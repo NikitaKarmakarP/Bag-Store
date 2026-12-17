@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="800" viewBox="0 0 800 800">
+  <rect width="800" height="800" fill="#f5f1eb" />
+  <ellipse cx="400" cy="625" rx="175" ry="22" fill="#e4ddd2" />
+  <!-- Crossbody strap -->
+  <path d="M275 340 C265 185, 535 185, 525 340" fill="none" stroke="#9a6b42" stroke-width="14" stroke-linecap="round" />
+  <!-- Gold strap rings -->
+  <circle cx="275" cy="345" r="10" fill="none" stroke="#c89d54" stroke-width="6" />
+  <circle cx="525" cy="345" r="10" fill="none" stroke="#c89d54" stroke-width="6" />
+  <!-- Quilted bag body -->
+  <rect x="245" y="340" width="310" height="240" rx="28" fill="#1c2a24" />
+  <!-- Subtle diamond quilting lines -->
+  <g stroke="#293d34" stroke-width="3">
+    <line x1="265" y1="430" x2="380" y2="570" />
+    <line x1="335" y1="410" x2="465" y2="570" />
+    <line x1="415" y1="410" x2="540" y2="555" />
+    <line x1="535" y1="430" x2="420" y2="570" />
+    <line x1="465" y1="410" x2="335" y2="570" />
+    <line x1="385" y1="410" x2="260" y2="555" />
+  </g>
+  <!-- Front flap -->
+  <path d="M245 368 Q245 340 273 340 L527 340 Q555 340 555 368 L555 445 Q400 480 245 445 Z" fill="#23362e" />
+  <!-- Clasp -->
+  <rect x="382" y="446" width="36" height="24" rx="6" fill="#c89d54" />
+  <text x="400" y="690" font-family="Georgia, serif" font-size="24" fill="#1c2a24" text-anchor="middle">Quilted Crossbody Sling</text>
+  <text x="400" y="722" font-family="Arial, sans-serif" font-size="15" fill="#777269" text-anchor="middle">Placeholder Graphic — Replace with product photo</text>
+</svg>
